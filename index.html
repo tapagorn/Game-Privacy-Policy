@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Psycho-Behavioral Game Hub</title>
+    <meta name="description" content="นโยบายความเป็นส่วนตัว (Privacy Policy) สำหรับผู้ใช้งานเว็บไซต์ Psycho-Behavioral Game Hub เพื่อรับทราบถึงการเก็บรวบรวม การใช้ และการปกป้องข้อมูลส่วนบุคคลตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล (PDPA)">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Google Fonts for Modern Thai Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS Variables & Color Scheme */
+        :root {
+            --primary: #6C63FF;
+            --secondary: #A855F7;
+            --accent: #EC4899;
+            --bg-color: #F8FAFC;
+            --text-color: #1E293B;
+            --card-bg: #FFFFFF;
+            --border-color: #E2E8F0;
+            --muted-text: #64748B;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --transition: all 0.3s ease;
+        }
+
+        [data-theme="dark"] {
+            --bg-color: #0F172A;
+            --text-color: #F8FAFC;
+            --card-bg: #1E293B;
+            --border-color: #334155;
+            --muted-text: #94A3B8;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            transition: var(--transition);
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--secondary);
+        }
+
+        /* Navbar */
+        header {
+            background-color: var(--card-bg);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .theme-toggle-btn {
+            background: transparent;
+            border: 1px solid var(--border-color);
+            color: var(--text-color);
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            cursor: pointer;
+            font-family: 'Prompt', sans-serif;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: var(--transition);
+        }
+
+        .theme-toggle-btn:hover {
+            background-color: var(--border-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 5rem 2rem;
+            background: linear-gradient(to bottom, rgba(108, 99, 255, 0.05), transparent);
+            animation: fadeIn 1s ease-out;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .hero p {
+            color: var(--muted-text);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Main Content Layout */
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto 4rem auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        /* Sidebar - Table of Contents */
+        .sidebar {
+            position: sticky;
+            top: 6rem;
+            background-color: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border-color);
+            animation: slideUp 0.8s ease-out;
+        }
+
+        .sidebar h3 {
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+            color: var(--primary);
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.5rem;
+        }
+
+        .toc-list {
+            list-style: none;
+        }
+
+        .toc-list li {
+            margin-bottom: 0.5rem;
+        }
+
+        .toc-list a {
+            color: var(--muted-text);
+            font-size: 0.95rem;
+            display: block;
+            padding: 0.4rem 0.5rem;
+            border-radius: 8px;
+            border-left: 3px solid transparent;
+        }
+
+        .toc-list a:hover, .toc-list a.active {
+            color: var(--primary);
+            background-color: rgba(108, 99, 255, 0.1);
+            border-left-color: var(--primary);
+        }
+
+        /* Policy Content Sections */
+        .content-area {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .policy-section {
+            background-color: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border-color);
+            animation: slideUp 0.8s ease-out;
+            transition: var(--transition);
+        }
+
+        .policy-section:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .policy-section h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .policy-section h2::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 24px;
+            background-color: var(--accent);
+            border-radius: 4px;
+        }
+
+        .policy-section h3 {
+            font-size: 1.15rem;
+            color: var(--primary);
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .policy-section p {
+            margin-bottom: 1rem;
+            color: var(--muted-text);
+        }
+
+        .policy-section ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--muted-text);
+        }
+
+        .policy-section li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight-box {
+            background-color: rgba(168, 85, 247, 0.1);
+            border-left: 4px solid var(--secondary);
+            padding: 1rem;
+            border-radius: 0 8px 8px 0;
+            margin: 1rem 0;
+            color: var(--text-color);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--card-bg);
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid var(--border-color);
+            color: var(--muted-text);
+            margin-top: auto;
+        }
+
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background-color: var(--primary);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            border: none;
+            box-shadow: 0 4px 10px rgba(108, 99, 255, 0.4);
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            z-index: 1000;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .main-container {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                position: static;
+                margin-bottom: 2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero { padding: 3rem 1rem; }
+            .hero h1 { font-size: 2rem; }
+            .policy-section { padding: 1.5rem; }
+            .back-to-top { bottom: 1rem; right: 1rem; width: 45px; height: 45px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navbar -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">Psycho-Behavioral Game Hub</div>
+            <button class="theme-toggle-btn" id="theme-toggle">
+                🌙 Dark Mode
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>🔒 Privacy Policy</h1>
+        <p>เราให้ความสำคัญกับความเป็นส่วนตัวและความปลอดภัยของข้อมูลผู้ใช้งาน<br><small style="opacity: 0.8;">Last Updated: 9 มิถุนายน 2569</small></p>
+    </section>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        
+        <!-- Sidebar: Table of Contents -->
+        <aside class="sidebar">
+            <h3>สารบัญ (Table of Contents)</h3>
+            <ul class="toc-list" id="toc-list">
+                <!-- JavaScript will auto-generate items here -->
+            </ul>
+        </aside>
+
+        <!-- Content Area -->
+        <main class="content-area" id="content-area">
+            
+            <div class="policy-section">
+                <h2>บทนำ</h2>
+                <p>เว็บไซต์ <strong>Psycho-Behavioral Game Hub</strong> ("เรา" หรือ "เว็บไซต์") มุ่งมั่นในการคุ้มครองข้อมูลส่วนบุคคลของผู้ใช้งาน ("ท่าน") ตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)</p>
+                <p>นโยบายฉบับนี้อธิบายถึงประเภทของข้อมูลที่เราเก็บรวบรวม วิธีการใช้ข้อมูล การเปิดเผยข้อมูล ระยะเวลาในการเก็บรักษา และสิทธิของผู้ใช้งานเกี่ยวกับข้อมูลส่วนบุคคล เพื่อให้ท่านเข้าใจถึงแนวทางการคุ้มครองข้อมูลของเราอย่างชัดเจน</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>1. ข้อมูลส่วนบุคคลที่เราเก็บรวบรวม</h2>
+                <p>เราใช้นโยบาย Data Minimization หรือการเก็บข้อมูลเท่าที่จำเป็นต่อการให้บริการ โดยอาจเก็บข้อมูลดังต่อไปนี้:</p>
+                
+                <h3>ข้อมูลที่ท่านให้โดยตรง</h3>
+                <ul>
+                    <li>เพศ (Gender)</li>
+                </ul>
+
+                <h3>ข้อมูลจากการใช้งานเกม</h3>
+                <ul>
+                    <li>คำตอบในเกมทดสอบบุคลิกภาพ</li>
+                    <li>คำตอบในเกมวิเคราะห์พฤติกรรม</li>
+                    <li>ผลการทายผลเชิงจิตวิทยาที่ระบบสร้างขึ้น</li>
+                </ul>
+
+                <h3>ข้อมูลทางเทคนิค</h3>
+                <ul>
+                    <li>IP Address</li>
+                    <li>ประเภทอุปกรณ์</li>
+                    <li>ประเภทเบราว์เซอร์</li>
+                    <li>ระบบปฏิบัติการ</li>
+                    <li>วันที่และเวลาเข้าใช้งาน</li>
+                    <li>หน้าที่เข้าชม</li>
+                </ul>
+
+                <h3>ข้อมูลจาก Cookies</h3>
+                
+                <div class="highlight-box">
+                    <strong>หมายเหตุ:</strong> ผู้ใช้งานสามารถเล่นเกมได้โดยไม่ต้องสมัครสมาชิก (Guest Mode) และไม่จำเป็นต้องให้ข้อมูลส่วนบุคคลเพิ่มเติม เพื่อรักษาความเป็นส่วนตัวในระดับสูงสุด
+                </div>
+            </div>
+
+            <div class="policy-section">
+                <h2>2. วัตถุประสงค์ในการเก็บรวบรวมและใช้ข้อมูล</h2>
+                <p>เราอาจใช้ข้อมูลของท่านเพื่อวัตถุประสงค์ดังต่อไปนี้:</p>
+                <ul>
+                    <li>สร้างและแสดงผลการทายผลเชิงจิตวิทยาและบุคลิกภาพ</li>
+                    <li>บันทึกผลการเล่นเกมชั่วคราวเพื่อแสดงผลลัพธ์</li>
+                    <li>พัฒนาและปรับปรุงเกมและเว็บไซต์</li>
+                    <li>วิเคราะห์พฤติกรรมการใช้งานเว็บไซต์ในภาพรวมโดยไม่ระบุตัวตน</li>
+                    <li>ปรับปรุงประสิทธิภาพ ความเสถียร และความปลอดภัยของระบบ</li>
+                    <li>ส่งข่าวสาร กิจกรรม หรือโปรโมชั่น (เฉพาะกรณีที่ได้รับความยินยอมจากท่าน)</li>
+                </ul>
+            </div>
+
+            <div class="policy-section">
+                <h2>3. ฐานทางกฎหมายในการประมวลผลข้อมูล</h2>
+                <p>การประมวลผลข้อมูลส่วนบุคคลของท่านดำเนินการภายใต้ฐานทางกฎหมายดังต่อไปนี้:</p>
+                <ul>
+                    <li><strong>ความยินยอม (Consent):</strong> สำหรับกิจกรรมที่ต้องได้รับความยินยอมจากผู้ใช้งานก่อนดำเนินการ</li>
+                    <li><strong>การปฏิบัติตามสัญญา (Contract):</strong> เพื่อให้บริการเกม การคำนวณผลลัพธ์ และการดำเนินการที่เกี่ยวข้องกับการให้บริการเว็บไซต์</li>
+                    <li><strong>ประโยชน์โดยชอบด้วยกฎหมาย (Legitimate Interest):</strong> เพื่อการพัฒนาเว็บไซต์ ปรับปรุงประสบการณ์ผู้ใช้งาน และรักษาความปลอดภัยของระบบ</li>
+                </ul>
+            </div>
+
+            <div class="policy-section">
+                <h2>4. การเปิดเผยข้อมูลส่วนบุคคล</h2>
+                <p>เราไม่มีนโยบายขาย แลกเปลี่ยน หรือให้เช่าข้อมูลส่วนบุคคลของท่านแก่บุคคลภายนอก อย่างไรก็ตาม เราอาจเปิดเผยข้อมูลในกรณีดังต่อไปนี้:</p>
+                
+                <h3>ผู้ให้บริการภายนอก</h3>
+                <p>ผู้ให้บริการดังกล่าวต้องมีมาตรฐานด้านความปลอดภัยและการคุ้มครองข้อมูลที่เหมาะสม เช่น:</p>
+                <ul>
+                    <li>ผู้ให้บริการโฮสติ้ง</li>
+                    <li>ผู้ให้บริการวิเคราะห์ข้อมูลเว็บไซต์ (เช่น Google Analytics)</li>
+                    <li>ผู้ให้บริการระบบคลาวด์</li>
+                </ul>
+
+                <h3>หน่วยงานภาครัฐ</h3>
+                <p>เมื่อมีกฎหมาย คำสั่งศาล หรือคำสั่งจากหน่วยงานที่มีอำนาจตามกฎหมายกำหนด</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>5. ระยะเวลาเก็บรักษาข้อมูล</h2>
+                <p>ข้อมูลส่วนบุคคลจะถูกเก็บรักษาเท่าที่จำเป็นต่อวัตถุประสงค์ในการใช้งาน:</p>
+                <ul>
+                    <li><strong>ข้อมูลเพศและคำตอบในเกม:</strong> เก็บรักษาไม่เกิน 30 วัน หลังจากนั้นระบบจะดำเนินการลบข้อมูลโดยอัตโนมัติ เว้นแต่ท่านได้ให้ความยินยอมเป็นอย่างอื่น</li>
+                    <li><strong>ข้อมูลทางเทคนิคและ Log Files:</strong> เก็บรักษาไม่เกิน 90 วัน หรือเป็นระยะเวลาที่กฎหมายกำหนด</li>
+                </ul>
+            </div>
+
+            <div class="policy-section">
+                <h2>6. สิทธิของท่านตาม PDPA</h2>
+                <p>ภายใต้พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 ท่านมีสิทธิดังต่อไปนี้:</p>
+                <ul>
+                    <li>สิทธิในการเข้าถึงข้อมูลส่วนบุคคล</li>
+                    <li>สิทธิในการแก้ไขข้อมูลให้ถูกต้อง</li>
+                    <li>สิทธิในการลบหรือทำลายข้อมูล</li>
+                    <li>สิทธิในการถอนความยินยอม</li>
+                    <li>สิทธิในการคัดค้านการประมวลผลข้อมูล</li>
+                    <li>สิทธิในการระงับการใช้ข้อมูล</li>
+                    <li>สิทธิในการขอโอนย้ายข้อมูล</li>
+                    <li>สิทธิในการร้องเรียนต่อคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล</li>
+                </ul>
+                <p>ท่านสามารถติดต่อเราเพื่อใช้สิทธิดังกล่าวได้ตลอดเวลา</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>7. มาตรการรักษาความปลอดภัยของข้อมูล</h2>
+                <p>เราใช้มาตรการด้านเทคนิคและมาตรการเชิงองค์กรที่เหมาะสมเพื่อปกป้องข้อมูลส่วนบุคคล เช่น:</p>
+                <ul>
+                    <li>การเข้ารหัสข้อมูล (Encryption)</li>
+                    <li>การจำกัดสิทธิ์การเข้าถึงข้อมูล</li>
+                    <li>การตรวจสอบและบันทึกการเข้าถึงข้อมูล</li>
+                    <li>การอัปเดตระบบรักษาความปลอดภัยอย่างสม่ำเสมอ</li>
+                    <li>การตรวจสอบช่องโหว่ด้านความปลอดภัยเป็นระยะ</li>
+                </ul>
+                <p>เพื่อป้องกันการสูญหาย การเข้าถึง การแก้ไข หรือการเปิดเผยข้อมูลโดยไม่ได้รับอนุญาต</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>8. การใช้คุกกี้ (Cookies)</h2>
+                <p>เว็บไซต์ใช้ Cookies ที่จำเป็นต่อการทำงานของระบบ รวมถึง Cookies เพื่อการวิเคราะห์การใช้งานเว็บไซต์ Cookies อาจถูกใช้เพื่อ:</p>
+                <ul>
+                    <li>จดจำการตั้งค่าของผู้ใช้งาน</li>
+                    <li>วิเคราะห์สถิติการใช้งานเว็บไซต์</li>
+                    <li>ปรับปรุงประสบการณ์ผู้ใช้งาน</li>
+                    <li>พัฒนาประสิทธิภาพของเว็บไซต์</li>
+                </ul>
+                <p>ท่านสามารถจัดการ ปฏิเสธ หรือลบ Cookies ได้ผ่านการตั้งค่าเบราว์เซอร์ของท่าน</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>9. ข้อสำคัญเกี่ยวกับผลการทายผลเชิงจิตวิทยา</h2>
+                <div class="highlight-box" style="background-color: rgba(236, 72, 153, 0.1); border-left-color: var(--accent);">
+                    <strong>ผลการทายผลทั้งหมดที่แสดงบนเว็บไซต์มีวัตถุประสงค์เพื่อ:</strong> ความบันเทิง, การเรียนรู้ และการสำรวจตนเองเท่านั้น
+                </div>
+                <p>ผลลัพธ์ดังกล่าวไม่ถือเป็น การวินิจฉัยทางจิตวิทยา, การวินิจฉัยทางการแพทย์, การประเมินสุขภาพจิต หรือคำแนะนำจากผู้เชี่ยวชาญ</p>
+                <p>เราไม่รับประกันความถูกต้องทางวิทยาศาสตร์หรือความแม่นยำของผลลัพธ์ 100% และไม่ควรนำผลลัพธ์ไปใช้ประกอบการตัดสินใจในเรื่องสำคัญของชีวิต การแพทย์ การศึกษา หรือการทำงาน</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>10. การเปลี่ยนแปลงนโยบายความเป็นส่วนตัว</h2>
+                <p>เราอาจปรับปรุงหรือแก้ไขนโยบายความเป็นส่วนตัวฉบับนี้เป็นครั้งคราว การเปลี่ยนแปลงทั้งหมดจะเผยแพร่บนเว็บไซต์พร้อมระบุวันที่อัปเดตล่าสุด และมีผลบังคับใช้ทันทีเมื่อเผยแพร่ ผู้ใช้งานควรตรวจสอบนโยบายนี้เป็นระยะเพื่อรับทราบข้อมูลล่าสุด</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>11. การติดต่อเรา</h2>
+                <p>หากท่านมีคำถาม ข้อเสนอแนะ หรือประสงค์จะใช้สิทธิของท่านเกี่ยวกับข้อมูลส่วนบุคคล สามารถติดต่อเราได้ที่:</p>
+                <ul>
+                    <li><strong>อีเมล:</strong> <a href="getthru54@gmail.com">getthru54@gmail.com</a></li>
+                    <li><strong>ช่องทางอื่น:</strong> ผ่านแบบฟอร์มติดต่อบนเว็บไซต์</li>
+                </ul>
+            </div>
+
+            <div class="policy-section">
+                <h2>12. วันที่มีผลบังคับใช้</h2>
+                <p><strong>Effective Date:</strong> 9 มิถุนายน 2569</p>
+                <p><strong>Last Updated:</strong> 9 มิถุนายน 2569</p>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Psycho-Behavioral Game Hub. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        &uarr;
+    </button>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // 1. Theme (Dark Mode) Management
+            const themeToggleBtn = document.getElementById('theme-toggle');
+            const htmlElement = document.documentElement;
+            
+            // Check LocalStorage for saved theme
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            htmlElement.setAttribute('data-theme', savedTheme);
+            updateThemeButtonText(savedTheme);
+
+            themeToggleBtn.addEventListener('click', () => {
+                const currentTheme = htmlElement.getAttribute('data-theme');
+                const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+                
+                htmlElement.setAttribute('data-theme', newTheme);
+                localStorage.setItem('theme', newTheme);
+                updateThemeButtonText(newTheme);
+            });
+
+            function updateThemeButtonText(theme) {
+                themeToggleBtn.innerHTML = theme === 'dark' ? '☀️ Light Mode' : '🌙 Dark Mode';
+            }
+
+            // 2. Auto-generate Table of Contents (TOC)
+            const tocList = document.getElementById('toc-list');
+            const sections = document.querySelectorAll('.policy-section');
+            const tocLinks = [];
+
+            sections.forEach((section, index) => {
+                // Generate a unique ID for each section if it doesn't have one
+                const sectionId = `section-${index + 1}`;
+                section.id = sectionId;
+
+                // Find the h2 element to use as title
+                const heading = section.querySelector('h2');
+                if (heading) {
+                    const li = document.createElement('li');
+                    const a = document.createElement('a');
+                    a.href = `#${sectionId}`;
+                    a.textContent = heading.textContent.replace(/^\d+\.\s*/, ''); // Remove numbering in TOC for cleaner look
+                    
+                    li.appendChild(a);
+                    tocList.appendChild(li);
+                    tocLinks.push(a);
+                }
+            });
+
+            // 3. ScrollSpy (Highlight active TOC link)
+            const observerOptions = {
+                root: null,
+                rootMargin: '-20% 0px -60% 0px', // Trigger area
+                threshold: 0
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Remove active class from all links
+                        tocLinks.forEach(link => link.classList.remove('active'));
+                        // Add active class to corresponding link
+                        const activeLink = document.querySelector(`.toc-list a[href="#${entry.target.id}"]`);
+                        if (activeLink) {
+                            activeLink.classList.add('active');
+                        }
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => observer.observe(section));
+
+            // 4. Back to Top Button Logic
+            const backToTopBtn = document.getElementById('backToTop');
+
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 300) {
+                    backToTopBtn.classList.add('visible');
+                } else {
+                    backToTopBtn.classList.remove('visible');
+                }
+            });
+
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
